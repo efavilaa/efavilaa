@@ -27,14 +27,14 @@
 ## 🌊 My Projects
 
 <!-- PROJECTS:START -->
-| Project | Description | Lang | ⭐ |
-|---|---|---|---|
-| [**Garabatos**](https://github.com/efavilaa/Garabatos) | — | CSS | 0 |
-| [**TC1031_SP**](https://github.com/efavilaa/TC1031_SP) | — | C++ | 0 |
-| [**TC1031_works**](https://github.com/efavilaa/TC1031_works) | — | C++ | 0 |
-| [**Integration-Confinamiento-Electromagn-tico-Hibrido**](https://github.com/efavilaa/Integration-Confinamiento-Electromagn-tico-Hibrido) | Simulación MATLAB de confinamiento de partículas cargadas en un reactor toroidal. Integra fuerzas eléctricas (Coulomb), magnéticas (Larmor) y control activo basado en Ampère/Biot-Savart, permitiendo comparar Euler, RK2 y RK4 mediante una visualización interactiva en tiempo real. | MATLAB | 0 |
-| [**Electromagnetismo-Modelado-de-Campos-Magenticos**](https://github.com/efavilaa/Electromagnetismo-Modelado-de-Campos-Magenticos) | Simulación en MATLAB de campos magnéticos generados por solenoides y confinamiento de protones mediante la fuerza de Lorentz. Incluye visualización 3D del campo, análisis de estabilidad, conservación de energía y comparación del efecto del número de espiras, corriente y geometría sobre el confinamiento. | MATLAB | 0 |
-| [**Electromagnetismo-Control-Activo**](https://github.com/efavilaa/Electromagnetismo-Control-Activo) | Simulación en MATLAB de confinamiento magnético activo de un protón dentro de un toroide de 16 cables. Incluye cálculo del campo magnético, fuerza de Lorentz, control sectorizado de rescate y comparación entre los métodos numéricos Euler, RK2 y RK4 para evaluar estabilidad y conservación de energía. | MATLAB | 0 |
+| Project | Description | Lang |
+|---|---|---|
+| [**Garabatos**](https://github.com/efavilaa/Garabatos) | — | CSS |
+| [**TC1031_SP**](https://github.com/efavilaa/TC1031_SP) | — | C++ |
+| [**TC1031_works**](https://github.com/efavilaa/TC1031_works) | — | C++ |
+| [**Integration-Confinamiento-Electromagn-tico-Hibrido**](https://github.com/efavilaa/Integration-Confinamiento-Electromagn-tico-Hibrido) | Simulación MATLAB de confinamiento de partículas cargadas en un reactor toroidal. Integra fuerzas eléctricas (Coulomb), magnéticas (Larmor) y control activo basado en Ampère/Biot-Savart, permitiendo comparar Euler, RK2 y RK4 mediante una visualización interactiva en tiempo real. | MATLAB |
+| [**Electromagnetismo-Modelado-de-Campos-Magenticos**](https://github.com/efavilaa/Electromagnetismo-Modelado-de-Campos-Magenticos) | Simulación en MATLAB de campos magnéticos generados por solenoides y confinamiento de protones mediante la fuerza de Lorentz. Incluye visualización 3D del campo, análisis de estabilidad, conservación de energía y comparación del efecto del número de espiras, corriente y geometría sobre el confinamiento. | MATLAB |
+| [**Electromagnetismo-Control-Activo**](https://github.com/efavilaa/Electromagnetismo-Control-Activo) | Simulación en MATLAB de confinamiento magnético activo de un protón dentro de un toroide de 16 cables. Incluye cálculo del campo magnético, fuerza de Lorentz, control sectorizado de rescate y comparación entre los métodos numéricos Euler, RK2 y RK4 para evaluar estabilidad y conservación de energía. | MATLAB |
 
 <sub>[See all repositories →](https://github.com/efavilaa?tab=repositories)</sub>
 <!-- PROJECTS:END -->
@@ -46,11 +46,12 @@
 Repositories I don't own where my pull requests got merged:
 
 <!-- CONTRIBUTIONS:START -->
-| Repository | Merged PRs | Latest |
-|---|---|---|
-| <img src="https://github.com/TEC-Andres.png?size=20" width="20"/> [**TEC-Andres/HackMTY-2026**](https://github.com/TEC-Andres/HackMTY-2026) | [11](https://github.com/TEC-Andres/HackMTY-2026/pulls?q=is%3Apr%20is%3Amerged%20author%3Aefavilaa) | [Detect fixes](https://github.com/TEC-Andres/HackMTY-2026/pull/47) |
-| <img src="https://github.com/catherinegd7.png?size=20" width="20"/> [**catherinegd7/AXIOMA**](https://github.com/catherinegd7/AXIOMA) | [2](https://github.com/catherinegd7/AXIOMA/pulls?q=is%3Apr%20is%3Amerged%20author%3Aefavilaa) | [Login](https://github.com/catherinegd7/AXIOMA/pull/11) |
-| <img src="https://github.com/AXIOMA-tec.png?size=20" width="20"/> [**AXIOMA-tec/axioma**](https://github.com/AXIOMA-tec/axioma) | [1](https://github.com/AXIOMA-tec/axioma/pulls?q=is%3Apr%20is%3Amerged%20author%3Aefavilaa) | [Fix image](https://github.com/AXIOMA-tec/axioma/pull/1) |
+| Repository | Commits | Merged PRs | Latest |
+|---|---|---|---|
+| <img src="https://github.com/catherinegd7.png?size=20" width="20"/> [**catherinegd7/AXIOMA**](https://github.com/catherinegd7/AXIOMA) | [22](https://github.com/catherinegd7/AXIOMA/commits?author=efavilaa) | [2](https://github.com/catherinegd7/AXIOMA/pulls?q=is%3Apr%20is%3Amerged%20author%3Aefavilaa) | [Merge pull request #1 from AXIOMA-tec/Fix-image](https://github.com/catherinegd7/AXIOMA/commit/d54f9552f3ac95cd1bae53d1f30c54982b06b93e) |
+| <img src="https://github.com/AXIOMA-tec.png?size=20" width="20"/> [**AXIOMA-tec/axioma**](https://github.com/AXIOMA-tec/axioma) | [22](https://github.com/AXIOMA-tec/axioma/commits?author=efavilaa) | [1](https://github.com/AXIOMA-tec/axioma/pulls?q=is%3Apr%20is%3Amerged%20author%3Aefavilaa) | [Merge pull request #1 from AXIOMA-tec/Fix-image](https://github.com/AXIOMA-tec/axioma/commit/d54f9552f3ac95cd1bae53d1f30c54982b06b93e) |
+| <img src="https://github.com/TEC-Andres.png?size=20" width="20"/> [**TEC-Andres/HackMTY-2026**](https://github.com/TEC-Andres/HackMTY-2026) | [11](https://github.com/TEC-Andres/HackMTY-2026/commits?author=efavilaa) | [11](https://github.com/TEC-Andres/HackMTY-2026/pulls?q=is%3Apr%20is%3Amerged%20author%3Aefavilaa) | [Detect fixes (#47)](https://github.com/TEC-Andres/HackMTY-2026/commit/d2cbebd13ae8ceef288de5fffa77e4f5fa05d33c) |
+| <img src="https://github.com/vanttec.png?size=20" width="20"/> [**vanttec/SWARM_Shows**](https://github.com/vanttec/SWARM_Shows) | [5](https://github.com/vanttec/SWARM_Shows/commits?author=efavilaa) | — | [super final 07 dic](https://github.com/vanttec/SWARM_Shows/commit/792ed0ef5ef2ad05c4a5ab75fbeff592c831637e) |
 <!-- CONTRIBUTIONS:END -->
 
 ### ⚡ Latest merged PRs
@@ -84,6 +85,6 @@ Repositories I don't own where my pull requests got merged:
 
 <div align="center">
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated 2026-12-17 00:39 UTC</sub>
+<sub>🤖 Auto-updated 2026-12-17 00:44 UTC</sub>
 <!-- UPDATED:END -->
 </div>
