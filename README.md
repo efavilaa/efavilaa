@@ -8,6 +8,7 @@
 
 <a href="https://github.com/efavilaa"><img src="https://img.shields.io/badge/GitHub-03121f?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/ethiel-favila-alvarado-459ba2358"><img src="https://img.shields.io/badge/LinkedIn-0077B6?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://efavila.itch.io/"><img src="https://img.shields.io/badge/itch.io-00B4D8?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
 
 <br/><br/>
 
@@ -43,7 +44,7 @@
 
 ## 🤝 Open Source Contributions
 
-Repositories I don't own where I've pushed commits or had pull requests merged:
+Repositories I don't own where my pull requests got merged:
 
 <!-- CONTRIBUTIONS:START -->
 | Repository | Commits | Merged PRs | Latest |
@@ -85,6 +86,6 @@ Repositories I don't own where I've pushed commits or had pull requests merged:
 
 <div align="center">
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated 2026-12-17 00:45 UTC</sub>
+<sub>🤖 Auto-updated 2026-12-17 00:44 UTC</sub>
 <!-- UPDATED:END -->
 </div>
