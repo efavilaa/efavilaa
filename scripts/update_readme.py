@@ -71,35 +71,59 @@ def merged_external_prs(user):
     return items
 
 
+def external_commits(user):
+    """Your commits on the default branch of public repos you don't own, with or without a PR."""
+    q = f"author:{user} -user:{user}"
+    items = []
+    for page in range(1, 11):
+        data = get("/search/commits", q=q, sort="author-date", order="desc", per_page=100, page=page)
+        items += data["items"]
+        if len(items) >= data["total_count"] or not data["items"]:
+            break
+    return items
+
+
 def render_projects(repos, user):
     if not repos:
         return "_No public projects yet — stay tuned!_"
-    rows = ["| Project | Description | Lang | ⭐ |", "|---|---|---|---|"]
+    rows = ["| Project | Description | Lang |", "|---|---|---|"]
     for r in repos:
         rows.append(f"| [**{r['name']}**]({r['html_url']}) | {esc(r['description']) or '—'} "
-                    f"| {r['language'] or '—'} | {r['stargazers_count']} |")
+                    f"| {r['language'] or '—'} |")
     rows.append(f"\n<sub>[See all repositories →](https://github.com/{user}?tab=repositories)</sub>")
     return "\n".join(rows)
 
 
-def render_contributions(prs, user):
-    if not prs:
+def render_contributions(prs, commits, user):
+    if not prs and not commits:
         return "_No merged contributions to other repos yet — first PR coming soon!_"
     by_repo = {}
     for pr in prs:
         full = pr["repository_url"].split("/repos/", 1)[1]
         by_repo.setdefault(full, []).append(pr)
-    ranked = sorted(by_repo.items(), key=lambda kv: len(kv[1]), reverse=True)[:MAX_CONTRIBUTIONS]
-    rows = ["| Repository | Merged PRs | Latest |", "|---|---|---|"]
-    for full, items in ranked:
-        latest = max(items, key=lambda p: p["closed_at"])
+    commits_by_repo = {}
+    for c in commits:
+        commits_by_repo.setdefault(c["repository"]["full_name"], []).append(c)
+    names = set(by_repo) | set(commits_by_repo)
+    ranked = sorted(names, key=lambda n: (-len(commits_by_repo.get(n, [])), -len(by_repo.get(n, [])), n.lower()))
+    rows = ["| Repository | Commits | Merged PRs | Latest |", "|---|---|---|---|"]
+    for full in ranked[:MAX_CONTRIBUTIONS]:
+        items = by_repo.get(full, [])
+        mine = commits_by_repo.get(full, [])
+        if mine:
+            title, url = mine[0]["commit"]["message"].split("\n", 1)[0], mine[0]["html_url"]
+        else:
+            last = max(items, key=lambda p: p["closed_at"])
+            title, url = last["title"], last["html_url"]
+        commits_link = f"https://github.com/{full}/commits?author={user}"
         owner = full.split("/")[0]
         prs_link = (f"https://github.com/{full}/pulls?q=" +
                     urllib.parse.quote(f"is:pr is:merged author:{user}"))
         rows.append(f"| <img src=\"https://github.com/{owner}.png?size=20\" width=\"20\"/> "
                     f"[**{full}**](https://github.com/{full}) "
-                    f"| [{len(items)}]({prs_link}) "
-                    f"| [{esc(latest['title'])[:60]}]({latest['html_url']}) |")
+                    f"| {f'[{len(mine)}]({commits_link})' if mine else '—'} "
+                    f"| {f'[{len(items)}]({prs_link})' if items else '—'} "
+                    f"| [{esc(title[:60])}]({url}) |")
     return "\n".join(rows)
 
 
@@ -129,12 +153,13 @@ def main():
 
     projects = owned_projects(user)
     prs = merged_external_prs(user)
+    commits = external_commits(user)
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
     with open(README, encoding="utf-8") as f:
         text = f.read()
     text = replace_block(text, "PROJECTS", render_projects(projects, user))
-    text = replace_block(text, "CONTRIBUTIONS", render_contributions(prs, user))
+    text = replace_block(text, "CONTRIBUTIONS", render_contributions(prs, commits, user))
     text = replace_block(text, "RECENT_PRS", render_recent(prs))
     text = replace_block(text, "UPDATED", f"<sub>🤖 Auto-updated {stamp}</sub>")
     with open(README, "w", encoding="utf-8") as f:
