@@ -30,12 +30,12 @@
 <!-- PROJECTS:START -->
 | Project | Description | Lang |
 |---|---|---|
+| [**skills-introduction-to-codeql**](https://github.com/efavilaa/skills-introduction-to-codeql) | Exercise: Introduction to CodeQL | Python |
 | [**Garabatos**](https://github.com/efavilaa/Garabatos) | — | CSS |
 | [**TC1031_SP**](https://github.com/efavilaa/TC1031_SP) | — | C++ |
 | [**TC1031_works**](https://github.com/efavilaa/TC1031_works) | — | C++ |
 | [**Integration-Confinamiento-Electromagn-tico-Hibrido**](https://github.com/efavilaa/Integration-Confinamiento-Electromagn-tico-Hibrido) | Simulación MATLAB de confinamiento de partículas cargadas en un reactor toroidal. Integra fuerzas eléctricas (Coulomb), magnéticas (Larmor) y control activo basado en Ampère/Biot-Savart, permitiendo comparar Euler, RK2 y RK4 mediante una visualización interactiva en tiempo real. | MATLAB |
 | [**Electromagnetismo-Modelado-de-Campos-Magenticos**](https://github.com/efavilaa/Electromagnetismo-Modelado-de-Campos-Magenticos) | Simulación en MATLAB de campos magnéticos generados por solenoides y confinamiento de protones mediante la fuerza de Lorentz. Incluye visualización 3D del campo, análisis de estabilidad, conservación de energía y comparación del efecto del número de espiras, corriente y geometría sobre el confinamiento. | MATLAB |
-| [**Electromagnetismo-Control-Activo**](https://github.com/efavilaa/Electromagnetismo-Control-Activo) | Simulación en MATLAB de confinamiento magnético activo de un protón dentro de un toroide de 16 cables. Incluye cálculo del campo magnético, fuerza de Lorentz, control sectorizado de rescate y comparación entre los métodos numéricos Euler, RK2 y RK4 para evaluar estabilidad y conservación de energía. | MATLAB |
 
 <sub>[See all repositories →](https://github.com/efavilaa?tab=repositories)</sub>
 <!-- PROJECTS:END -->
@@ -86,6 +86,6 @@ Repositories I don't own where my pull requests got merged:
 
 <div align="center">
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated 2026-12-17 00:48 UTC</sub>
+<sub>🤖 Auto-updated 2026-12-17 12:00 UTC</sub>
 <!-- UPDATED:END -->
 </div>
