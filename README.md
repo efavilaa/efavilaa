@@ -43,7 +43,7 @@
 
 ## 🤝 Open Source Contributions
 
-Repositories I don't own where my pull requests got merged:
+Repositories I don't own where I've pushed commits or had pull requests merged:
 
 <!-- CONTRIBUTIONS:START -->
 | Repository | Commits | Merged PRs | Latest |
